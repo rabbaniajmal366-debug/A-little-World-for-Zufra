@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f6">
+<title>A Little World For Zufu ♡</title>
+<style>:root{--pink:#f6a9c7;--rose:#b65c83;--deep:#98466f;--ink:#65485e;--cream:#fffaf7;--lav:#e9ddff;--gold:#c99a68;--glass:#fffafbd9}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(ellipse at 12% 8%,#fff 0,transparent 35%),radial-gradient(ellipse at 88% 35%,#eadfff99 0,transparent 32%),linear-gradient(145deg,#fff9fb,#fce7f0 48%,#f1eaff);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;z-index:-1;background-image:radial-gradient(#c88ba8 0.65px,transparent .65px);background-size:17px 17px}button{font:inherit;cursor:pointer}nav{position:fixed;z-index:20;top:13px;left:50%;transform:translateX(-50%);display:flex;gap:5px;padding:8px;background:#fffaf0dc;border:1px solid #fff;border-radius:32px;box-shadow:0 10px 35px #8e4c6b20;backdrop-filter:blur(16px);max-width:96vw;white-space:nowrap;overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{flex:0 0 auto;color:var(--deep);text-decoration:none;font:12px Arial,sans-serif;padding:9px 12px;border-radius:22px;transition:.25s}nav a:hover,nav a:focus{background:#f9dce8;outline:none}section{min-height:92svh;padding:112px 22px 76px;display:flex;align-items:center;justify-content:center;position:relative;isolation:isolate}.wrap{width:min(930px,100%);text-align:center}.eyebrow{font:10px Arial,sans-serif;letter-spacing:3.5px;text-transform:uppercase;color:#b66d91}h1{font-size:clamp(54px,11vw,102px);line-height:.92;margin:20px 0;color:var(--deep);font-weight:normal;letter-spacing:-3px}h2{font-size:clamp(34px,7vw,58px);font-weight:normal;color:var(--deep);margin:12px 0 18px;letter-spacing:-1.4px}p{font-size:18px;line-height:1.7}.small{font:12px Arial,sans-serif;line-height:1.7;color:#98768b}.pill{display:inline-block;background:#fff9;border:1px solid white;border-radius:30px;padding:9px 15px;font:12px Arial,sans-serif;color:var(--deep)}.btn{display:inline-block;border:1px solid #a64e78;border-radius:30px;padding:14px 24px;background:linear-gradient(135deg,#b75b84,#94466e);color:white;box-shadow:0 10px 24px #a94d7830;transition:transform .25s,box-shadow .25s;text-decoration:none}.btn:hover{transform:translateY(-3px);box-shadow:0 15px 30px #a94d7840}.btn:disabled{cursor:not-allowed;transform:none;box-shadow:none}.secondary{background:#fff;color:var(--deep);border:1px solid #f0c4d5}.hero-card{width:min(1100px,100%);margin-inline:auto;padding:clamp(36px,5vw,72px) 30px;border:1px solid #fff;background:linear-gradient(145deg,#ffffffd9,#fff6faad);border-radius:36px;box-shadow:0 25px 80px #a94d7818;position:relative;overflow:hidden}.hero-card:before{content:"";position:absolute;width:250px;height:250px;border:1px solid #e8b8cb66;border-radius:50%;top:-165px;right:-80px;box-shadow:0 0 0 20px #e8b8cb12,0 0 0 40px #e8b8cb0a}.bow{font-size:49px;animation:float 3.5s ease-in-out infinite;display:inline-block;filter:drop-shadow(0 5px 8px #d58cab55)}@keyframes float{50%{transform:translateY(-10px) rotate(5deg)}}.sparkle{position:absolute;color:#d68bac;opacity:.75;animation:twinkle 3s infinite ease-in-out;pointer-events:none}@keyframes twinkle{50%{opacity:.18;transform:scale(.65) rotate(25deg)}}.heart{position:absolute;pointer-events:none;opacity:.65;animation:drift 8s ease-in-out infinite}@keyframes drift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-25px) rotate(8deg)}}.envelope{width:min(330px,85vw);height:205px;margin:30px auto;position:relative;cursor:pointer;filter:drop-shadow(0 12px 18px #a94d7820)}.env-back{position:absolute;inset:0;background:#f6b8ce;border-radius:12px}.env-front{position:absolute;inset:0;background:#f9c8d9;clip-path:polygon(0 100%,0 0,50% 58%,100% 0,100% 100%)}.env-flap{position:absolute;inset:0;background:#eea7c1;clip-path:polygon(0 0,100% 0,50% 65%);transform-origin:top;transition:.6s;z-index:2}.env-heart{position:absolute;z-index:3;top:75px;left:0;right:0;font-size:35px;transition:.4s}.envelope.open .env-flap{transform:rotateX(180deg);opacity:.5}.letter{display:none;max-width:620px;margin:20px auto;padding:30px 27px;text-align:left;background:#fffdf9;border:1px solid #f6dce6;border-radius:8px;box-shadow:0 12px 35px #a94d7815;line-height:1.8;font-size:17px;white-space:pre-line}.letter.show{display:block;animation:appear .6s ease}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:34px auto 20px}.memory{background:#fffdfd;padding:13px 13px 22px;box-shadow:0 12px 32px #a94d7818;transform:rotate(var(--tilt));border:1px solid #fff;border-radius:5px;transition:transform .3s,box-shadow .3s;cursor:pointer}.memory:hover{transform:rotate(0) translateY(-7px);box-shadow:0 20px 38px #a94d7825}.memory .photo{aspect-ratio:9/16;background:linear-gradient(135deg,#ffe0eb,#e9ddff);display:grid;place-items:center;font-size:42px;border-radius:3px;overflow:hidden;position:relative}.memory .photo:after{content:"";position:absolute;inset:0;border:1px solid #ffffff50;pointer-events:none}.memory .photo img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .6s}.memory:hover img{transform:scale(1.045)}.memory strong{display:block;font-size:17px;margin-top:13px;font-weight:normal;color:var(--deep)}.memory span{font:11px Arial,sans-serif;color:#a17a90;display:block;margin-top:7px}.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px auto;max-width:850px}.reason{border:1px solid #fff;background:linear-gradient(145deg,#ffffffdb,#fff5f9d9);border-radius:20px;padding:20px;color:var(--ink);min-height:142px;transition:.25s;box-shadow:0 8px 25px #a94d780b;position:relative;overflow:hidden}.reason:hover{transform:translateY(-5px);background:white;box-shadow:0 14px 28px #a94d7818}.reason b{display:block;color:var(--deep);font-size:19px;font-weight:normal;margin-bottom:10px}.reason span{font:12px Arial,sans-serif;color:#98768b;line-height:1.55;display:block}.reason.revealed{background:#fff0f6;border-color:#edc1d3}.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px}.time{background:#fff9;border:1px solid white;border-radius:19px;padding:17px 20px;min-width:88px;box-shadow:0 8px 25px #a94d780d}.time strong{display:block;font-size:clamp(25px,4vw,34px);color:var(--deep);font-weight:normal;font-variant-numeric:tabular-nums}.time span{font:10px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#a17a90}.gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;max-width:780px;margin:30px auto}.gift{background:#fffafc;border:1px solid white;border-radius:22px;padding:23px 14px;box-shadow:0 10px 28px #a94d7810;transition:.25s;color:var(--deep);min-height:150px}.gift:hover{transform:translateY(-5px) rotate(-1deg);box-shadow:0 16px 32px #a94d781e}.gift .gift-icon{display:block;font-size:37px;margin-bottom:10px}.gift small{font:11px Arial,sans-serif;color:#a17a90}.secret-note{display:none;background:#fffdf9;border:1px dashed #dba6bc;border-radius:18px;padding:20px;margin:15px auto;max-width:600px;animation:appear .35s ease}.secret-note.show{display:block}.secret-note p{font-size:17px;margin:0}footer{padding:28px;text-align:center;font:11px Arial,sans-serif;color:#a17a90}body.celebrating:after{content:"🎉  ✨  💗  🎀  ✨  🎉";position:fixed;z-index:30;top:12%;left:0;right:0;text-align:center;font-size:clamp(24px,6vw,55px);animation:celebrate 1.2s ease-in-out infinite alternate;pointer-events:none}@keyframes celebrate{from{transform:translateY(-8px) scale(.95);opacity:.7}to{transform:translateY(12px) scale(1.05);opacity:1}}
+@media(min-width:900px){
+ #home{min-height:100svh;padding-top:100px;padding-bottom:55px}
+ #home .wrap{width:min(1160px,100%)}
+ #home .hero-card{min-height:min(690px,calc(100svh - 150px));display:flex;flex-direction:column;align-items:center;justify-content:center}
+ #home .hero-card h1{font-size:clamp(76px,8vw,118px)}
+ #memories .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;max-width:900px}
+ #memories .memory{max-width:260px;justify-self:center;width:100%}
+}
+
+@media(max-width:700px){nav{gap:0;top:8px;padding:6px}nav a{padding:8px 9px;font-size:10px}section{padding:100px 17px 65px;min-height:88svh}.grid{grid-template-columns:repeat(2,1fr);gap:14px}.reasons{grid-template-columns:repeat(2,1fr)}.reason{padding:15px 12px;min-height:135px}.gift-grid{grid-template-columns:repeat(2,1fr)}.letter{font-size:15px;padding:23px 19px}}@media(max-width:390px){nav a{padding:8px 7px;font-size:9px}.reasons{grid-template-columns:1fr 1fr}.memory{padding:9px 9px 15px}.memory strong{font-size:14px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+#reasons .reason{min-height:158px;border-radius:23px;background:linear-gradient(150deg,#fffefd,#fff2f7);border:1px solid #fff;box-shadow:0 10px 28px #9d55751a;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;perspective:900px}
+#reasons .reason b{font-size:20px;letter-spacing:.2px}
+#reasons .reason span{font-size:11px;letter-spacing:.2px}
+#reasons .reason.revealed{background:linear-gradient(145deg,#fff7fb,#f1e9ff);border-color:#e6bfd0;transform:translateY(-3px)}
+#reasons .reason.revealed span{font:14px/1.65 Georgia,serif;color:#77546a}
+#secrets .gift{font-family:Georgia,serif;font-size:17px}
+#secrets .gift small{display:block;margin-top:8px}
+#queen{padding:88px 18px 78px;min-height:100svh;background:radial-gradient(ellipse at 50% 0%,#fff4d6 0,transparent 36%),linear-gradient(135deg,#281b3d,#49304f 48%,#1d233b);overflow:hidden}
+.queen-stage{position:relative;isolation:isolate;width:min(1040px,100%);padding:clamp(30px,5vw,70px);margin:auto;text-align:center;color:#f9e9c8;border:1px solid #d8b779;border-radius:8px;background:linear-gradient(180deg,#322341ed,#201d35f2);box-shadow:0 30px 90px #08051180,inset 0 0 0 8px #d5b36b13,inset 0 0 0 10px #d5b36b18}
+.queen-stage:before{content:"";position:absolute;inset:16px;border:1px solid #d8b77966;pointer-events:none;z-index:-1}
+.queen-stage:after{content:"♛     ✦     ♛     ✦     ♛";position:absolute;top:24px;left:0;right:0;color:#d9b97523;font-size:clamp(28px,5vw,60px);letter-spacing:12px;z-index:-1}
+.queen-topline,.queen-kicker,.queen-seal,.queen-footer{font-family:Arial,sans-serif;letter-spacing:2.5px;font-size:10px}
+.queen-topline{color:#d9b975;line-height:1.8}
+.queen-crown{font-size:clamp(56px,9vw,90px);margin:30px 0 12px;color:#e8c87e;text-shadow:0 0 30px #e8c87e55;animation:float 4s ease-in-out infinite}
+.queen-kicker{color:#e6c78a}
+.queen-heading{font-size:clamp(46px,8vw,88px);line-height:1.05;color:#fff2d3;margin:20px 0 12px;text-shadow:0 5px 25px #0005}
+.queen-heading em{font-style:italic;color:#e8c87e}
+.queen-rule{display:flex;align-items:center;gap:14px;max-width:380px;margin:26px auto;color:#d9b975}
+.queen-rule:before,.queen-rule:after{content:"";height:1px;background:linear-gradient(90deg,transparent,#d9b975);flex:1}
+.queen-rule:after{transform:rotate(180deg)}
+.queen-subtitle{font-size:clamp(15px,2.3vw,20px);color:#f4e4c8}
+.queen-seal{display:inline-block;border:1px solid #d9b975;padding:10px 18px;margin:18px auto;color:#e8c87e}
+.queen-copy{max-width:740px;margin:28px auto;color:#f0e3d0;text-align:left}
+.queen-copy p{font-size:clamp(15px,2vw,18px);line-height:1.85}
+.queen-copy strong{color:#f4d68e}
+.royal-decrees{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px auto}
+.royal-decrees div{padding:22px 16px;border:1px solid #d9b97566;background:linear-gradient(145deg,#ffffff0c,#d9b9750b);min-height:175px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.royal-decrees span{font-size:24px;color:#e8c87e}
+.royal-decrees b{font-weight:normal;color:#f8e6bd;font-size:18px}
+.royal-decrees small{font:12px/1.7 Arial,sans-serif;color:#d5c4b3}
+.queen-signoff{font-size:clamp(26px,4vw,42px);font-style:italic;color:#e8c87e;margin:32px 0 24px}
+.queen-footer{padding-top:22px;border-top:1px solid #d9b97555;color:#c9ae80;line-height:1.8}
+.queen-ornament{position:absolute;top:50%;font-size:clamp(35px,6vw,65px);color:#d9b97535}
+.queen-ornament-left{left:3%}.queen-ornament-right{right:3%}
+.finale-reveal{max-width:690px;margin:28px auto 0;padding:clamp(24px,5vw,44px);border:1px solid #e7c987;border-radius:12px;background:linear-gradient(145deg,#fffdf7,#fff1f6 55%,#f1eaff);box-shadow:0 24px 65px #7e45652c;animation:finaleIn .85s cubic-bezier(.2,.8,.2,1) both;position:relative;overflow:hidden}
+.finale-reveal[hidden]{display:none}
+@keyframes finaleIn{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+.finale-stars{color:#c08a50;letter-spacing:12px;font-size:18px}
+.finale-crown{font-size:58px;margin:12px}
+.finale-label{font:10px Arial,sans-serif;letter-spacing:2.5px;color:#a66b87}
+.finale-reveal h3{font-size:clamp(28px,5vw,42px);font-weight:normal;color:#91476b;margin:12px}
+.finale-reveal p{font-size:16px;line-height:1.8;color:#75546a}
+.finale-reveal .finale-bold{font-size:19px;color:#9b4e73}
+.finale-sign{font-style:italic;color:#a66b87;margin:20px 0}
+.finale-bottom{border-top:1px solid #e8cbd8;padding-top:15px;font:9px Arial,sans-serif;letter-spacing:1.6px;color:#b27d96}
+@media(max-width:700px){.royal-decrees{grid-template-columns:1fr}.royal-decrees div{min-height:130px}.queen-stage{padding:34px 25px}.queen-ornament{display:none}#reasons .reason{min-height:145px}}
+
+/* ── Romantic rose-garden theme upgrade ── */
+:root{
+ --pink:#f3a8c4;--rose:#ad426e;--deep:#783451;--ink:#583c4d;
+ --cream:#fff9f6;--lav:#e9d8ef;--gold:#c99a68;--glass:#fffaf2e8;
+ --wine:#6f2949;--blush:#f9dbe5;--petal:#fff0f4;
+}
+html{scroll-padding-top:105px}
+body{
+ color:var(--ink);
+ background:
+  radial-gradient(ellipse at 8% 12%,#fff 0,transparent 29%),
+  radial-gradient(ellipse at 92% 24%,#f6d6e5b8 0,transparent 31%),
+  radial-gradient(ellipse at 50% 92%,#e8d9f2a8 0,transparent 36%),
+  linear-gradient(135deg,#fff9f7 0%,#fce8ef 42%,#f4e9f4 72%,#fff8f2 100%);
+}
+body:before{
+ opacity:.18;background-image:
+ radial-gradient(#bd7894 0.7px,transparent .7px),
+ radial-gradient(#d6a8b9 0.6px,transparent .6px);
+ background-size:23px 23px,37px 37px;background-position:0 0,11px 15px;
+}
+body:after{
+ content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55;
+ background:
+ radial-gradient(ellipse at 0% 55%,#f4b9d044 0,transparent 26%),
+ radial-gradient(ellipse at 100% 78%,#d8c0e944 0,transparent 28%);
+}
+nav{
+ top:15px;padding:9px 12px;gap:7px;
+ background:linear-gradient(135deg,#fffdf8f2,#fff0f5ed);
+ border:1px solid #fff;outline:1px solid #e8c4d1a6;outline-offset:3px;
+ box-shadow:0 15px 45px #71334b24, inset 0 1px #fff;
+}
+nav a{
+ font-size:11px;letter-spacing:.25px;padding:10px 14px;
+ transition:background .25s,color .25s,transform .25s;
+}
+nav a:hover,nav a:focus{background:linear-gradient(135deg,#f7d5e1,#eee1f4);color:#71334f;transform:translateY(-1px)}
+section{padding-top:125px;padding-bottom:90px}
+section:not(#home):not(#queen){
+ background:linear-gradient(180deg,#fff9f600,#fff9f67a 48%,#fff9f600);
+}
+section:not(#queen):before{
+ content:"";position:absolute;left:50%;top:34px;transform:translateX(-50%);
+ width:110px;height:1px;background:linear-gradient(90deg,transparent,#d7a6b9,transparent);
+}
+section:not(#queen):after{
+ content:"✧  ♡  ✧";position:absolute;top:19px;left:50%;transform:translateX(-50%);
+ padding:0 14px;background:#fff9f6;color:#c58ba2;font-size:12px;letter-spacing:5px;
+}
+.eyebrow{color:#a45b7b;letter-spacing:4px;font-size:10px;text-shadow:0 1px #fff}
+h1,h2{color:var(--wine);text-shadow:0 2px 0 #fff8,0 10px 30px #a34c6e12}
+h1{letter-spacing:-3.8px}
+h2{letter-spacing:-1.7px}
+p{color:#674b5c}
+.small{color:#99788a}
+.hero-card{
+ padding:clamp(40px,6vw,82px) 32px;
+ border:1px solid #fff;
+ border-radius:42px 42px 42px 12px;
+ background:
+  radial-gradient(circle at 92% 12%,#f8dce8a6 0,transparent 25%),
+  linear-gradient(145deg,#fffefcf2,#fff4f8e8 58%,#f8f0f9ed);
+ box-shadow:0 35px 95px #87435b25,0 7px 22px #a14c6b0e,inset 0 0 0 1px #f1d9e2;
+}
+.hero-card:before{
+ width:330px;height:330px;top:-220px;right:-100px;
+ border-color:#d9a5b966;box-shadow:0 0 0 22px #e8b8cb16,0 0 0 46px #e8b8cb0d,0 0 0 70px #e8b8cb08;
+}
+.hero-card:after{
+ content:"";position:absolute;left:20px;bottom:20px;width:80px;height:80px;
+ border-left:1px solid #d9a5b977;border-bottom:1px solid #d9a5b977;
+ border-radius:0 0 0 20px;pointer-events:none;
+}
+.bow{font-size:58px;filter:drop-shadow(0 8px 12px #bd78945a)}
+#home .hero-card p:not(.small){font-size:clamp(18px,2vw,22px);color:#75465d}
+.btn{
+ border:1px solid #a64b70;
+ background:linear-gradient(120deg,#8c3659,#c05e85 52%,#9e426b);
+ box-shadow:0 13px 30px #913d612e,inset 0 1px #ffffff55;
+ letter-spacing:.2px;
+}
+.btn:hover{box-shadow:0 18px 38px #913d6140}
+.secondary{background:linear-gradient(135deg,#fff,#fff0f5);border:1px solid #e7b9cb;color:#873d5d}
+#memories .memory{
+ position:relative;padding:14px 14px 24px;border-radius:8px 8px 16px 8px;
+ background:linear-gradient(145deg,#fff,#fff9f6);
+ box-shadow:0 18px 42px #75445a20,0 2px 5px #75445a0b;
+ border:1px solid #fff;outline:1px solid #e9d1d9;outline-offset:3px;
+}
+#memories .memory:before{
+ content:"";position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-2deg);
+ width:68px;height:19px;background:#eac2c7b8;border:1px solid #fff8;
+ box-shadow:0 2px 5px #75445a12;z-index:2;
+}
+#memories .memory:nth-child(2):before{background:#d9c6e7c9;transform:translateX(-50%) rotate(2deg)}
+#memories .memory:nth-child(3):before{background:#f0d6a8c9}
+.memory .photo{border-radius:4px;background:#f7e4eb;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 6px #e8cbd6}
+.memory strong{font-size:18px;color:#843c5b}
+.memory span{color:#a17b8d;letter-spacing:.3px}
+#reasons .reason{
+ border:1px solid #fff;background:
+ radial-gradient(circle at 100% 0%,#f7d9e6a3 0,transparent 42%),
+ linear-gradient(145deg,#fffefa,#fff0f5);
+ border-radius:24px 24px 24px 8px;
+ box-shadow:0 14px 34px #84465d18,inset 0 0 0 1px #f5e3e9;
+}
+#reasons .reason:after{
+ content:"♡";position:absolute;right:13px;top:7px;color:#d8a1b5;font-size:18px;opacity:.6;
+}
+#reasons .reason:hover{background:linear-gradient(145deg,#fff,#ffeaf2);box-shadow:0 20px 38px #84465d25}
+#reasons .reason b{color:#843c5b}
+#reasons .reason.revealed{background:linear-gradient(145deg,#fff8fa,#f1e8f7);border-color:#e6bfd0}
+.countdown{gap:15px}
+.time{
+ border:1px solid #fff;outline:1px solid #edd2dc;outline-offset:2px;
+ background:linear-gradient(145deg,#fffefaed,#fff0f5e8);
+ box-shadow:0 12px 28px #85475d14;
+}
+.time strong{color:#813a5a}
+.time span{color:#9d7087}
+#secrets .gift{
+ position:relative;overflow:hidden;border:1px solid #fff;
+ background:radial-gradient(circle at 100% 0%,#f6dce7 0,transparent 45%),linear-gradient(145deg,#fffefa,#fff1f6);
+ border-radius:24px 24px 24px 8px;
+ box-shadow:0 14px 32px #85475d17,inset 0 0 0 1px #f4e2e9;
+}
+#secrets .gift:after{content:"✧";position:absolute;right:13px;top:9px;color:#c58ba2;font-size:19px}
+#secrets .gift:hover{background:linear-gradient(145deg,#fff,#fce5ee)}
+.secret-note{
+ background:linear-gradient(135deg,#fffefa,#fff0f5);
+ border:1px dashed #d69bb2;box-shadow:0 12px 32px #85475d14;
+}
+#letter .envelope{filter:drop-shadow(0 18px 24px #8d47652b)}
+#letter .env-back{background:linear-gradient(135deg,#f2a9c2,#d7799f)}
+#letter .env-front{background:linear-gradient(145deg,#f8c5d7,#eaa0bd)}
+#letter .env-flap{background:linear-gradient(135deg,#e996b4,#d9789c)}
+#letter .env-heart{color:#9b3f65;text-shadow:0 2px 7px #fff8}
+#letter .letter{
+ background:
+  linear-gradient(#fffdf9ed,#fffdf9ed),
+  repeating-linear-gradient(0deg,transparent 0 31px,#e9d9dc 32px);
+ border:1px solid #ead2d9;border-radius:8px 8px 22px 8px;
+ box-shadow:0 20px 55px #7e45551c,0 0 0 5px #fff8;
+}
+#queen{box-shadow:inset 0 35px 70px #0b081b25,inset 0 -35px 70px #0b081b25}
+#queen .queen-stage{box-shadow:0 35px 100px #08051199,inset 0 0 0 8px #d5b36b13,inset 0 0 0 10px #d5b36b18,0 0 50px #d9b97512}
+#queen .queen-heading{font-family:Georgia,'Times New Roman',serif}
+#queen .royal-decrees div{box-shadow:inset 0 0 30px #d9b97508,0 12px 30px #0002}
+#queen .queen-seal{box-shadow:0 0 0 4px #d9b97512,inset 0 0 20px #d9b97512}
+.finale-reveal{
+ border-radius:26px 26px 26px 8px;
+ box-shadow:0 26px 75px #7e45652e,0 0 0 5px #fff8,inset 0 0 0 1px #f4dce5;
+}
+footer{color:#a2768b;letter-spacing:.8px}
+@media(max-width:700px){
+ nav{max-width:calc(100vw - 16px);top:9px;padding:6px 8px;gap:2px}
+ nav a{padding:9px 10px;font-size:10px}
+ .hero-card{border-radius:30px 30px 30px 8px;padding:38px 22px}
+ .hero-card:after{width:48px;height:48px;left:13px;bottom:13px}
+ section:not(#queen):after{top:14px}
+ #memories .memory{padding:11px 11px 18px}
+ #memories .memory:before{width:52px;height:15px;top:-8px}
+ #reasons .reason{border-radius:19px 19px 19px 7px}
+ .time{min-width:75px;padding:14px 15px}
+}
+@media(prefers-reduced-motion:reduce){
+ .bow,.sparkle,.heart{animation:none!important}
+}
+
+
+/* Queen section contrast correction: richer antique gold and warm ivory */
+#queen .queen-stage{color:#e6d2ad}
+#queen .queen-topline{color:#c49a55}
+#queen .queen-kicker{color:#d2a65f}
+#queen .queen-crown{color:#d9ad59;text-shadow:0 3px 14px #d9ad5930}
+#queen .queen-heading{color:#f0d9aa;text-shadow:0 3px 16px #0008}
+#queen .queen-heading em{color:#d8aa58;text-shadow:0 2px 10px #0006}
+#queen .queen-rule{color:#c49a55}
+#queen .queen-rule:before,#queen .queen-rule:after{background:linear-gradient(90deg,transparent,#c49a55)}
+#queen .queen-subtitle{color:#e4cda5}
+#queen .queen-seal{color:#d7ad64;border-color:#c49a55}
+#queen .queen-copy{color:#ddc9a9}
+#queen .queen-copy p{color:#ddc9a9}
+#queen .queen-copy strong{color:#e8c276}
+#queen .royal-decrees div{border-color:#b99355a0;background:linear-gradient(145deg,#ffffff0b,#c49a550d)}
+#queen .royal-decrees span{color:#cda65e}
+#queen .royal-decrees b{color:#e7d0a3}
+#queen .royal-decrees small{color:#cdbb9e}
+#queen .queen-signoff{color:#d6aa60}
+#queen .queen-footer{color:#bda276;border-top-color:#b9935577}
+#queen .queen-ornament{color:#c49a552b}
+
+
+/* DREAMY ROMANTIC UNIVERSE — visual layer only */
+:root{
+ --pink:#f4b5ca;--rose:#bd6d8d;--deep:#92516f;--ink:#624b5a;
+ --cream:#fffaf5;--lav:#eee5fa;--gold:#c6a06a;--glass:#fffaf0d9;
+ --blush:#f9e5ec;--peach:#f8e2d6;
+}
+html{scroll-behavior:smooth}
+body{
+ background:
+  radial-gradient(ellipse at 8% 12%,rgba(255,255,255,.98) 0,rgba(255,255,255,0) 32%),
+  radial-gradient(ellipse at 92% 18%,rgba(231,218,247,.7) 0,transparent 34%),
+  radial-gradient(ellipse at 78% 82%,rgba(248,215,203,.55) 0,transparent 34%),
+  linear-gradient(138deg,#fffaf7 0%,#fbeaf0 37%,#f6eaf3 69%,#fff5ed 100%);
+ background-attachment:fixed;
+}
+body:before{opacity:.13;background-image:radial-gradient(#bd8da2 .7px,transparent .7px);background-size:23px 23px;z-index:0}
+body:after{
+ content:"";position:fixed;inset:-15%;z-index:0;pointer-events:none;opacity:.7;
+ background:radial-gradient(circle at 16% 26%,#fff9 0 2px,transparent 3px),radial-gradient(circle at 73% 64%,#fff9 0 3px,transparent 4px),radial-gradient(circle at 52% 12%,#e9c9d866 0 2px,transparent 3px);
+ background-size:190px 190px,260px 260px,230px 230px;animation:ambientGlow 24s ease-in-out infinite alternate;
+}
+@keyframes ambientGlow{from{transform:translate3d(-1%,0,0);opacity:.42}to{transform:translate3d(1%,1%,0);opacity:.82}}
+nav{background:linear-gradient(135deg,rgba(255,252,248,.92),rgba(255,239,245,.88));border-color:#fff8;box-shadow:0 12px 38px #87536b20,0 2px 8px #fff9;}
+nav a{color:#89516d}nav a:hover,nav a:focus{background:linear-gradient(135deg,#f8dce7,#f1e7f8);box-shadow:inset 0 0 0 1px #fff8}
+section{z-index:1}
+section:not(#home):not(#queen):nth-of-type(even) .wrap{position:relative}
+#home{background:radial-gradient(ellipse at 50% 45%,#fff8 0,transparent 65%)}
+#home .hero-card{background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(255,245,248,.78) 58%,rgba(255,250,239,.84));border:1px solid #fff;box-shadow:0 28px 90px #a45e7c20, inset 0 1px 0 #fff;backdrop-filter:blur(13px)}
+#home .hero-card:after{content:"";position:absolute;inset:12px;border:1px solid #d9b98b55;border-radius:28px;pointer-events:none}
+#home h1,h2{ text-shadow:0 5px 24px #d69ab51c }
+.eyebrow{color:#a96a87;letter-spacing:3.8px}
+.btn{background:linear-gradient(135deg,#c47796,#a65378 58%,#92516f);border-color:#e7c2cf;box-shadow:0 10px 25px #a94d7830, inset 0 1px 0 #ffffff55;letter-spacing:.15px}
+.btn:hover{transform:translateY(-3px) scale(1.015);box-shadow:0 17px 34px #a94d7838,0 0 20px #e9bfd055}
+.secondary{background:linear-gradient(135deg,#fffefa,#fff0f5);border-color:#e7c4d1}
+.pill,.time{background:linear-gradient(145deg,#fffdf9e8,#fff2f7d9);border-color:#fff;box-shadow:0 9px 28px #9c607715}
+.memory{background:linear-gradient(145deg,#fffefa,#fff5f7);border:1px solid #fff;box-shadow:0 14px 34px #87536b1c,0 2px 5px #fff;}
+.memory:hover{box-shadow:0 22px 42px #87536b2a,0 0 0 4px #fff8}
+.memory .photo{background:linear-gradient(135deg,#f9dce7,#eee5fa 55%,#f8e6d9)}
+.reason,.gift{background:linear-gradient(145deg,rgba(255,255,255,.9),rgba(255,244,248,.86));border-color:#fff;box-shadow:0 12px 30px #87536b14,inset 0 1px 0 #fff}
+.reason:hover,.gift:hover{box-shadow:0 18px 36px #87536b20,0 0 0 3px #fff8}
+.reason.revealed{background:linear-gradient(145deg,#fff8fb,#f1eafb);border-color:#e5bfd0}
+.letter{background:linear-gradient(145deg,#fffefa,#fff8f7);border:1px solid #e8cbd4;box-shadow:0 18px 50px #87536b1a,0 0 0 6px #fff7;}
+.envelope{filter:drop-shadow(0 16px 22px #a94d7830)}
+.envelope .env-back{background:linear-gradient(135deg,#f4bfd0,#e9a9c1)}
+.envelope .env-front{background:linear-gradient(135deg,#fbd8e3,#f2b9ce)}
+.envelope .env-flap{background:linear-gradient(135deg,#f0a9c2,#e99ab7)}
+.secret-note{background:linear-gradient(145deg,#fffefa,#fff3f7);border-color:#d8b48c;box-shadow:0 12px 30px #87536b12}
+#memories{background:radial-gradient(ellipse at 50% 50%,#fff8 0,transparent 68%)}
+#reasons{background:radial-gradient(ellipse at 50% 50%,#f9e8f066 0,transparent 70%)}
+#secrets{background:radial-gradient(ellipse at 50% 48%,#fff9 0,transparent 68%)}
+#wish .hero-card{background:linear-gradient(145deg,#fffefaed,#fff0f5e8 65%,#f8f0fbeb);border:1px solid #fff;box-shadow:0 20px 55px #87536b18}
+#queen{position:relative;isolation:isolate}
+#queen:before{content:"";position:absolute;inset:18px;pointer-events:none;border:1px solid #c49a5544;border-radius:30px;z-index:-1}
+footer{position:relative;z-index:1;background:linear-gradient(90deg,transparent,#fff6,transparent);color:#9a7185}
+/* A few gentle drifting petals and glints, kept behind content and out of the way. */
+.romantic-atmosphere{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:1;}
+.ambient-petal{position:absolute;top:-35px;width:11px;height:17px;border-radius:90% 10% 90% 10%;background:linear-gradient(145deg,#fff0f5,#d98eaa);opacity:.48;filter:drop-shadow(0 2px 4px #9d597522);animation:petalFall var(--fall,19s) linear infinite;animation-delay:var(--delay,0s)}
+.ambient-glint{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 9px 3px #e8bfd1aa;opacity:0;animation:glint 5s ease-in-out infinite;animation-delay:var(--delay,0s)}
+@keyframes petalFall{0%{transform:translate3d(0,-5vh,0) rotate(0deg)}50%{transform:translate3d(35px,52vh,0) rotate(180deg)}100%{transform:translate3d(-20px,110vh,0) rotate(360deg)}}
+@keyframes glint{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:.75;transform:scale(1.4)}}
+@media(max-width:700px){body{background-attachment:scroll}.ambient-petal{opacity:.32}.hero-card{backdrop-filter:blur(8px)}#home .hero-card:after{inset:8px}}
+@media(prefers-reduced-motion:reduce){.ambient-petal,.ambient-glint,body:after{animation:none!important}.ambient-petal{display:none}}
+
+
+/* Three keepsake scrapbook frames — original photo files remain untouched. */
+#memories .grid{max-width:1050px;gap:clamp(18px,3vw,38px);align-items:start}
+#memories .memory{padding:16px 15px 23px;border-radius:13px 13px 20px 9px;overflow:visible;transform:rotate(var(--tilt));background:linear-gradient(145deg,#fffefa,#fff5f8);box-shadow:0 22px 48px #87445e25,0 3px 8px #87445e12;outline:1px solid #fff;outline-offset:4px}
+#memories .memory:before{display:none}
+#memories .scrap-frame{position:relative;padding:13px 11px 12px;margin:3px 0 8px;border-radius:9px;background:linear-gradient(145deg,#fff,#fff7f8);box-shadow:inset 0 0 0 1px #ffffff,0 7px 18px #7b45551a;isolation:isolate}
+#memories .photo{position:relative;z-index:1;aspect-ratio:9/14;width:100%;overflow:hidden;border-radius:3px;background:#f8e5ec;box-shadow:0 0 0 4px #fff,0 0 0 5px #ead4dc;}
+#memories .photo img{object-fit:contain;transform:none!important}
+#memories .scrap-sticker{position:absolute;z-index:3;display:grid;place-items:center;pointer-events:none;filter:drop-shadow(0 3px 3px #71435a33);line-height:1}
+#memories .sticker-a{top:-14px;left:-12px;font-size:clamp(25px,3.2vw,39px);transform:rotate(-13deg)}
+#memories .sticker-b{right:-13px;top:22%;font-size:26px;color:#d8799c;text-shadow:0 1px #fff}
+#memories .sticker-c{bottom:-12px;left:12%;font-size:24px;color:#c99a68}
+#memories .sticker-d{right:-11px;bottom:7%;font-size:23px}
+#memories .coquette .scrap-frame{border:1px solid #edc4d3;background:repeating-linear-gradient(135deg,#fffaf9 0 8px,#fff3f6 8px 10px)}
+#memories .coquette .scrap-frame:before{content:"";position:absolute;inset:4px;border:1px dashed #dca9bd;border-radius:7px;pointer-events:none}
+#memories .coquette .scrap-frame:after{content:"♡  ·  pearl keepsake  ·  ♡";position:absolute;bottom:-7px;left:0;right:0;text-align:center;font:8px Arial,sans-serif;letter-spacing:1.5px;color:#b97994;background:#fff8f5;padding:2px;z-index:2}
+#memories .coquette .sticker-a{font-size:39px}
+#memories .collage .scrap-frame{border:1px solid #e7b9c9;background:linear-gradient(145deg,#fff7fa,#fff)}
+#memories .collage .scrap-frame:before{content:"";position:absolute;top:-8px;left:18%;width:64%;height:18px;background:repeating-linear-gradient(90deg,#f4c7d5 0 8px,#fff0f4 8px 16px);border:1px solid #fff;box-shadow:0 2px 5px #8c52641c;transform:rotate(-4deg);z-index:4}
+#memories .collage .scrap-frame:after{content:"✿  ✧  🍓  ✧  ✿";position:absolute;right:2px;bottom:-12px;color:#d17d9e;font-size:16px;letter-spacing:5px;z-index:3}
+#memories .collage .sticker-b{background:#fff;border:2px solid #f1c8d6;border-radius:50%;width:39px;height:39px;font-size:22px}
+#memories .princess .scrap-frame{border:1px solid #d7b978;background:linear-gradient(145deg,#fffdf5,#fff0f2);box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px #e7d2a5,0 8px 20px #8a66431c}
+#memories .princess .scrap-frame:before{content:"♛  ✦  ♛";position:absolute;top:-16px;left:0;right:0;text-align:center;color:#b88a43;font-size:21px;letter-spacing:8px;text-shadow:0 1px #fff;z-index:4}
+#memories .princess .scrap-frame:after{content:"✧  ROYAL MEMORY  ✧";position:absolute;bottom:-8px;left:10%;right:10%;text-align:center;background:#fff9ef;color:#a77c3e;border:1px solid #e5d2a9;border-radius:20px;font:8px Arial,sans-serif;letter-spacing:1.5px;padding:4px;z-index:4}
+#memories .princess .sticker-a{font-size:31px;top:-19px}
+#memories .memory strong{font:600 clamp(12px,1.35vw,15px) Arial,sans-serif;letter-spacing:1.2px;margin-top:17px;color:#934d6a}
+#memories .memory span{font-size:10px;line-height:1.55;margin-top:8px}
+#memories .memory:hover{transform:rotate(0) translateY(-7px) scale(1.015)}
+#queen .queen-heading em{font-size:.83em;white-space:nowrap}
+#queen .royal-proclamation{padding:18px 20px;text-align:center;border-top:1px solid #d9b97577;border-bottom:1px solid #d9b97577;background:linear-gradient(90deg,transparent,#d9b97512,transparent);font-size:clamp(16px,2vw,20px);color:#f8e8cc}
+#queen .royal-proclamation strong{color:#f4d68e}
+@media(max-width:700px){#memories .grid{grid-template-columns:1fr;max-width:330px;gap:34px}#memories .memory{width:100%;max-width:none;padding:14px 14px 20px}#memories .scrap-frame{padding:14px 12px}#memories .photo{aspect-ratio:9/13}#queen .queen-heading em{white-space:normal}}
+
+
+/* QUEEN ZUFU — royal scrapbook atelier */
+#queen{
+ background:
+ radial-gradient(ellipse at 50% 12%,#f8dbe8 0,transparent 32%),
+ radial-gradient(ellipse at 12% 88%,#e7d7ef 0,transparent 28%),
+ linear-gradient(145deg,#2b1c37,#4b2c49 55%,#211d35);
+}
+#queen .queen-stage{
+ border:1px solid #d9b879;border-radius:26px 26px 26px 8px;
+ background:
+ radial-gradient(ellipse at 50% 0%,#f5d7e51c,transparent 48%),
+ linear-gradient(160deg,#39253fef,#241c35f5);
+ box-shadow:0 35px 100px #09051199,inset 0 0 0 7px #d5b36b12,inset 0 0 0 9px #d5b36b20;
+}
+#queen .queen-stage:before{inset:14px;border:1px solid #e7c9a35c;border-radius:18px 18px 18px 5px}
+.royal-scrap-tape{position:absolute;top:-7px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:23px;background:#eec5d4d9;border:1px solid #fff8;box-shadow:0 4px 12px #0002}
+.royal-title-ribbon{display:inline-block;margin:12px auto 0;padding:9px 16px;background:linear-gradient(90deg,#a64d73,#d18aa5,#a64d73);color:#fff7ee;border:1px solid #f2d6aa;font:10px Arial,sans-serif;letter-spacing:2px;box-shadow:0 8px 22px #0003}
+.queen-crown{position:relative;display:inline-block;animation:queenCrownFloat 3.8s ease-in-out infinite;filter:drop-shadow(0 0 18px #f3c9dc88)}
+@keyframes queenCrownFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(2deg)}}
+.queen-crown:after{content:"✧";position:absolute;top:-10px;right:-28px;color:#ffe7a8;font-size:25px;animation:queenTwinkle 1.7s ease-in-out infinite}
+@keyframes queenTwinkle{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.25) rotate(25deg)}}
+.royal-seal-emblem{width:104px;height:104px;margin:18px auto 12px;border-radius:50%;display:grid;place-items:center;position:relative;color:#f4d58e;background:radial-gradient(circle,#7b3e5c 0 48%,#d6ae68 49% 52%,#3b263f 53% 68%,#d6ae68 69% 72%,#553148 73%);box-shadow:0 10px 25px #0005,0 0 0 5px #d6ae6822}
+.royal-seal-emblem:before{content:"✦  ZS  ✦";font:italic 24px Georgia,serif;text-shadow:0 2px 6px #0008}
+.royal-seal-emblem:after{content:"ROYAL SEAL";position:absolute;bottom:18px;font:7px Arial,sans-serif;letter-spacing:2px;color:#f7dfaa}
+.royal-decree-paper{max-width:760px;margin:28px auto 12px;padding:24px clamp(18px,4vw,38px);text-align:left;color:#71485b;background:linear-gradient(145deg,#fffaf1,#fff0f4 70%,#f5eafa);border:1px solid #e4c48d;border-radius:5px 18px 5px 18px;box-shadow:0 18px 42px #0003,inset 0 0 0 5px #fff9;position:relative}
+.royal-decree-paper:before{content:"✦  THE ROYAL DECREE  ✦";display:block;text-align:center;font:10px Arial,sans-serif;letter-spacing:2.4px;color:#a66b49;padding-bottom:13px;border-bottom:1px solid #d8b98c}
+.royal-decree-paper h3{text-align:center;font:italic clamp(23px,4vw,34px) Georgia,serif;color:#8c4264;margin:17px 0}
+.royal-decree-paper p{font:14px/1.8 Georgia,serif;color:#6f5260;margin:10px 0}
+.royal-throne{width:min(290px,75vw);height:225px;margin:20px auto 25px;position:relative;display:grid;place-items:center}
+.throne-back{position:absolute;top:10px;width:190px;height:170px;border:8px ridge #d8ad68;border-radius:95px 95px 24px 24px;background:radial-gradient(circle at 50% 28%,#f9dce8,#c66d96 75%);box-shadow:0 12px 30px #0005,inset 0 0 0 7px #fff2}
+.throne-back:before{content:"♛";position:absolute;top:28px;left:0;right:0;text-align:center;font-size:62px;color:#ffdf9b;text-shadow:0 3px 12px #7a3b5b}
+.throne-seat{position:absolute;bottom:14px;width:245px;height:68px;border:7px ridge #d9b36e;border-radius:22px 22px 35px 35px;background:linear-gradient(145deg,#f3c4d6,#a94f79);box-shadow:0 15px 22px #0005}
+.throne-seat:before{content:"";position:absolute;left:50%;top:-25px;transform:translateX(-50%);width:120px;height:35px;border-radius:50%;background:#d9b36e;box-shadow:inset 0 0 0 5px #f5dfad}
+.throne-pillow{position:absolute;z-index:2;bottom:36px;font-size:35px;filter:drop-shadow(0 3px 5px #71344b)}
+.royal-decrees div{border-radius:14px 14px 14px 4px;background:linear-gradient(145deg,#fff1f61a,#f4d7e00a)!important}
+.royal-welcome{position:absolute;z-index:8;inset:0;display:grid;place-items:center;padding:22px;background:linear-gradient(135deg,#26182feF,#482b48f2);border-radius:26px 26px 26px 8px;opacity:1;visibility:visible;transition:opacity .7s,visibility .7s}
+.royal-welcome.dismissed{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-card{width:min(560px,100%);padding:clamp(26px,5vw,46px) 24px;text-align:center;border:1px solid #dfbd7a;border-radius:22px 22px 22px 6px;background:radial-gradient(circle at 50% 0%,#f9d9e9,#fff4f0 55%,#f3e7f2);color:#76435c;box-shadow:0 25px 75px #0007,inset 0 0 0 6px #fff8;position:relative}
+.welcome-card:before{content:"";position:absolute;inset:12px;border:1px dashed #d6ad75;border-radius:15px;pointer-events:none}
+.welcome-eyebrow{font:10px Arial,sans-serif;letter-spacing:3px;color:#a36b80}
+.welcome-card .welcome-crown{font-size:56px;display:block;margin:8px auto;animation:queenCrownFloat 2.6s infinite}
+.welcome-card h3{font:italic clamp(29px,6vw,43px) Georgia,serif;color:#8a4564;margin:10px 0}
+.welcome-card p{font:15px/1.7 Georgia,serif;color:#78576a;max-width:420px;margin:10px auto 20px}
+.welcome-card .btn{position:relative;z-index:1}
+.royal-confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.royal-confetti i{position:absolute;top:-30px;font-style:normal;font-size:19px;animation:royalFall 4.5s linear forwards}
+@keyframes royalFall{to{transform:translateY(110vh) rotate(480deg);opacity:0}}
+@media(max-width:700px){.royal-welcome{padding:14px}.royal-decree-paper{padding:20px 17px}.royal-throne{transform:scale(.9);margin:8px auto 16px}}
+</style>
+</head>
+<body>
+<div class="romantic-atmosphere" aria-hidden="true" id="romanticAtmosphere"></div>
+<nav aria-label="Website sections"><a href="#home">Home</a><a href="#memories">Memories</a><a href="#reasons">Why you ♡</a><a href="#secrets">Secrets</a><a href="#queen">Her Majesty 👑</a><a href="#letter">Letter</a><a href="#wish">2027 ✨</a></nav>
+
+<section id="home">
+<span class="sparkle" style="top:18%;left:12%">✦</span><span class="sparkle" style="top:30%;right:12%;animation-delay:1s">✧</span><span class="heart" style="top:67%;left:8%;font-size:24px">♡</span><span class="heart" style="top:20%;right:7%;font-size:19px;animation-delay:2s">♡</span>
+<div class="wrap">
+<div class="hero-card">
+<div class="bow">🎀</div>
+<div class="eyebrow">a little universe, wrapped in pyaar</div>
+<h1>Heyyy,<br> Zufu!</h1>
+<p>Oye meri choti si pyaari Zufu…<br>aapke liye ek choti si pyaari duniya banayi hai. ♡</p>
+<p class="small">Thoda sa pyaar, dher saari warmth, kuch yaadein aur sirf aapke naam New Year magic ✨</p>
+<a class="btn" href="#memories" style="margin-top:12px">Come closer, meri jaan ♡</a>
+</div>
+<p class="small">✧ made with lots of pyaar · just for Zufu ✧</p>
+</div>
+</section>
+
+
+<section id="queen">
+<div class="royal-welcome" id="royalWelcome" aria-label="Royal welcome ceremony">
+ <div class="welcome-card">
+  <div class="welcome-eyebrow">THE ROYAL COURT OF ZUFU · PRESENTS</div>
+  <span class="welcome-crown">👑</span>
+  <h3>Her Majesty is arriving…</h3>
+  <p>The royal doors are open, the crown is polished, and the kingdom is waiting to welcome its most precious Queen.</p>
+  <button class="btn" id="beginRoyalCeremony" type="button">Begin the royal welcome ✨</button>
+ </div>
+</div>
+<div class="royal-confetti" id="royalConfetti" aria-hidden="true"></div>
+<div class="queen-stage">
+<div class="royal-scrap-tape" aria-hidden="true"></div>
+<div class="queen-ornament queen-ornament-left">✦</div><div class="queen-ornament queen-ornament-right">✧</div>
+<div class="queen-topline">THE UNITED KINGDOM · THE ZUFU ROYAL COURT · EST. FOREVER</div>
+<div class="royal-title-ribbon">HER ROYAL HIGHNESS · THE MOST PRECIOUS QUEEN</div>
+<div class="royal-seal-emblem" role="img" aria-label="Golden royal seal with the initials ZS"></div>
+<div class="queen-crown">♛</div>
+<div class="royal-throne" aria-label="A pink and gold royal throne">
+ <div class="throne-back"></div><div class="throne-seat"></div><div class="throne-pillow">🎀</div>
+</div>
+<div class="queen-kicker">A VERY IMPORTANT ROYAL ANNOUNCEMENT</div>
+<h2 class="queen-heading">Her Majesty<br><em>Queen Zufra Sayema</em></h2>
+<div class="queen-rule"><span>✦</span></div>
+<p class="queen-subtitle">Her Royal Highness, Queen Zufra Sayema — The Most Precious Queen of the Kingdom 👑</p>
+<div class="queen-seal">BY ROYAL DECREE</div>
+<div class="queen-copy">
+<p class="royal-proclamation">Hear ye, hear ye! Let it be known throughout the kingdom that the one and only <strong>Queen Zufra Sayema</strong> has arrived. 👑</p>
+<p>Her Majesty's royal duties include spreading cuteness, delivering unexpected comedy, making the ordinary feel magical, and occasionally reminding everyone that she is, in fact, the Queen of England.</p>
+<p>The royal court recognises her signature qualities: a crown-worthy personality, excellent taste in being iconic, and a talent for turning a simple conversation into a whole event.</p>
+</div>
+<div class="royal-decree-paper">
+ <h3>By the Love &amp; Honour of the Royal Court</h3>
+ <p>Let it be officially and forever declared that <strong>Her Royal Highness, Queen Zufra Sayema</strong>, is hereby crowned the beloved and most precious Queen of this little kingdom.</p>
+ <p>May her days be adorned with kindness, her heart protected by peace, and her royal path filled with laughter, beautiful memories, and every happiness she deserves.</p>
+ <p style="text-align:center;font-style:italic;color:#a66b80">Issued with endless affection · The Royal Court of Zufu</p>
+</div>
+<div class="royal-decrees">
+<div><span>Ⅰ</span><b>Royal law no. 1</b><small>Her Majesty is always allowed to be dramatic. It is a royal privilege.</small></div>
+<div><span>Ⅱ</span><b>Royal law no. 2</b><small>Tea, treats, laughter and pretty things must never be unnecessarily delayed.</small></div>
+<div><span>Ⅲ</span><b>Royal law no. 3</b><small>Every room must acknowledge the Queen's entrance. Even the Wi-Fi.</small></div>
+</div>
+<div class="queen-signoff">Long may she reign.</div>
+<div class="queen-footer">GOD SAVE THE QUEEN · AND KEEP HER SMILING ♡</div>
+</div>
+</section>
+
+<section id="letter">
+<div class="wrap">
+<div class="eyebrow">a heartfelt note, just for you</div>
+<h2>A letter, from my heart… 💌</h2>
+<p class="small" id="lockNote">Yeh letter New Year par unlock hoga. Tab tak thoda suspense! 🔒🎀</p>
+<div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+<div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div><div class="env-heart">♡</div>
+</div>
+<div class="letter" id="letterText"><!-- EDIT YOUR LETTER BELOW -->
+Meri pyaari Babee, 🎀
+
+Sabse pehle, Happy New Year meri choti si pyaari zindagi! 💖🎀
+
+Mujhe pata hai ki pichla saal aap kai liye utna easy nahi tha. Kaafi kuch hua, kuch din shayad bohot heavy lage honge, aur Faisal ke saat joh howa uskai baad cheezein aur difficult feel hui hongi. Main yeh nahi bolunga ki bas sab bhool jao, kyunki feelings ko switch off karna itna easy nahi hota. Jo aapne feel kiya, woh valid hai. Aap ko time lene ka poora haq hai.
+
+Bas ek baat yaad rakhna kisi ek relationship ka end aapki value decide nahi karta. Aapka worth kisi ke rehne ya chale jaane se kam nahi hoti. Aap abhi wahi pyaari, funny, strong aur special Zufu ho. Dheere dheere apne aap ko time dena, apni khushi ko dobara discover karna, aur apne dil par pressure mat daalna ki aap ko har waqt okay hi rehna hai.
+
+Agar kabhi sad feel ho, toh apni feelings ko dabaana mat. Maireh sai baat kar lena I am always here for you babe, thoda rest karna, aur choti choti cheezon mein khushi dhoondhna my love. Ek difficult chapter ka matlab yeh nahi ki poori story bhi difficult hogi. InshaAllah aage aap kai liye bohot achhe din, naye experiences aur beautiful memories hain maireh jaan. 💖
+
+Aur meri taraf se bhi ek sorry, agar kabhi maine aapko tang kiya, gusse mein kuch ulta seedha bola, ya aapki feelings samajhne mein late ho gaya. Mera intention kabhi aapko hurt karna nahi hota na babe aapko toh pata hai. Main chahta hoon ki aap khul ke hanso, apne dreams ke liye try karo, aur apni little si khushi ko kabhi lose na karo.
+
+Thank you for being you, Zufu. aapki random baatein, aapka cute sa andaaz aur aapki choti choti nautanki sab yaad rehne wali hain. 😭🎀
+
+2027 ke liye meri wish hai ki aapko sukoon mile, confidence mile, achhe log milen, aur aap kai paas smile karne ki bohot saari wajahen hon. Jo cheez aap kai liye achhi ho, Allah usse aap kai naseeb mein kare. Ameen.
+
+I hope comming year, aap kai liye bohot saari khushiyan, sukoon, hasi aur beautiful memories lekar aaye. Jo bhi aap dil se chahti ho, Allah kare aapko usse bhi behtar mile. Ameen. 💖
+
+Aur haan, zyada nakhrai mat dikhana…, maireh baat maana agar aapkai health sai related hai toh... warna main tang karna band nahi karunga aur naraz hojaonga. 😭
+
+Weh sai toh hum sabh moth sai karrebh horai ek saal, toh haan is saal inshallah Allah ko razi karneh mai bhi laga daingai
+
+Apna khayal rakhna, meri choti si pyaari Zufu. You deserve happiness, respect, peace and all the good things.
+
+Happyyy New Year 2027! 💗✨
+
+— Ajmal
+<!-- EDIT YOUR LETTER ABOVE -->
+</div>
+<button class="btn secondary" id="letterBtn" type="button">Open my letter 💗</button>
+</div>
+</section>
+
+<section id="memories">
+<div class="wrap">
+<div class="eyebrow">little moments, forever close</div><h2>Our little memory corner 📸</h2>
+<p>Kuch moments itne pyaare hote hain ki dil karta hai unhein hamesha sambhaal kar rakhein. ♡</p>
+<div class="grid">
+<div class="memory coquette" style="--tilt:-2deg" tabindex="0" role="button" aria-label="Memory one"><div class="scrap-frame"><span class="scrap-sticker sticker-a">🎀</span><span class="scrap-sticker sticker-b">♡</span><span class="scrap-sticker sticker-c">✧</span><span class="scrap-sticker sticker-d">🤍</span><div class="photo"><img src="photos/zufu-photo-1.png" alt="Zufu photo one"></div></div><strong>COQUETTE BOWS</strong><span>Our first little memory · one for the keepsake box ♡</span></div>
+<div class="memory collage" style="--tilt:1.5deg" tabindex="0" role="button" aria-label="Memory two"><div class="scrap-frame"><span class="scrap-sticker sticker-a">🍒</span><span class="scrap-sticker sticker-b">🐰</span><span class="scrap-sticker sticker-c">💌</span><span class="scrap-sticker sticker-d">🌸</span><div class="photo"><img src="photos/zufu-photo-2.webp" alt="Zufu photo two"></div></div><strong>CUTE STICKER COLLAGE</strong><span>That Zufu smile · instant mood-lifter ✨</span></div>
+<div class="memory princess" style="--tilt:-1deg" tabindex="0" role="button" aria-label="Memory three"><div class="scrap-frame"><span class="scrap-sticker sticker-a">👑</span><span class="scrap-sticker sticker-b">🌹</span><span class="scrap-sticker sticker-c">✦</span><span class="scrap-sticker sticker-d">♡</span><div class="photo"><img src="photos/zufu-photo-3.webp" alt="Zufu photo three"></div></div><strong>PRINCESS SCRAPBOOK</strong><span>Just being Zufu · chaos, cuteness, all of it 🎀</span></div>
+</div>
+<p class="small">Yeh choti si scrapbook un lamhon ke naam, jo chehre par apne aap smile le aate hain. Kisi photo ko tap kijiye. 💗</p>
+<div class="secret-note" id="memoryNote"><p>Every little memory has a way of becoming a favourite. 💗</p></div>
+</div>
+</section>
+
+<section id="reasons">
+<div class="wrap"><div class="eyebrow">little reasons my heart smiles</div><h2>Aap itni special kyun hain ♡</h2><p class="small">Har card ke andar aapke liye ek chota sa pyaara message chhupa hai. Tap karke dekhiye. ♡</p>
+<div class="reasons">
+<button class="reason" aria-expanded="false" data-message="Aapki presence se normal days bhi thode brighter ho jaate hain. Aap jahan hoti hain, wahan apni si warmth aa jaati hai. 🌸"><b>🌸 Your vibe</b><span>tap to reveal ✨</span></button>
+<button class="reason" aria-expanded="false" data-message="Aap jitna sochti hain, usse kahin zyada capable hain. Apne aap par bharosa rakhiye, Zufu. 🦋"><b>🦋 Your strength</b><span>tap to reveal ✨</span></button>
+<button class="reason" aria-expanded="false" data-message="Aapki hasi aur random baatein honestly ek poori scrapbook deserve karti hain. 🎀"><b>🎀 Your little things</b><span>tap to reveal ✨</span></button>
+<button class="reason" aria-expanded="false" data-message="Aap hamesha kindness, respect, sukoon aur har achhi cheez deserve karti hain. Never settle for less. 💗"><b>💗 A reminder</b><span>tap to reveal ✨</span></button>
+<button class="reason" aria-expanded="false" data-message="Aapki thodi si royal nautanki bhi duniya ko less boring banati hai. Aur yeh baat record mein likhi ja chuki hai. 😭"><b>🍓 Cute chaos</b><span>tap to reveal ✨</span></button>
+<button class="reason" aria-expanded="false" data-message="Jis din aap khud ko best feel na karein, us din bhi aap utni hi important aur pyaar ke laayak hain. 🌙"><b>🌙 On hard days</b><span>tap to reveal ✨</span></button>
+<button class="reason" aria-expanded="false" data-message="Aapke dreams important hain. Dheere dheere, ek step at a time — aap bohot kuch achieve kar sakti hain. ✨"><b>✨ Your dreams</b><span>tap to reveal ✨</span></button>
+<button class="reason" aria-expanded="false" data-message="Aapka kind aur soft-hearted hona aapki khoobsurati hai, weakness nahi. 🩷"><b>🩷 Your heart</b><span>tap to reveal ✨</span></button>
+<button class="reason" aria-expanded="false" data-message="Bas aap jaisi hain, waisi hi rahiye. Aapka apna ek alag sparkle hai, Your Majesty. 👑"><b>👑 One of one</b><span>tap to reveal ✨</span></button>
+</div></div></section>
+
+<section id="secrets">
+<div class="wrap"><div class="eyebrow">psst… aapke liye ek secret room</div><h2>A little room full of pyaar 🎁</h2><p>Har surprise mein aapke liye thoda sa pyaar, izzat aur ek choti si smile chhupi hai. ♡</p>
+<div class="gift-grid">
+<button class="gift" data-secret="Ek choti si reminder: aapki presence ordinary conversations ko bhi special bana deti hai. Aap genuinely appreciated hain. 💌"><span class="gift-icon">💌</span>A royal note<small>sealed with a little pyaar</small></button>
+<button class="gift" data-secret="Her Majesty ko officially permission hai: jitni marzi silly baatein karein, khul ke hasein aur cute pictures lein. Royal order hai! 🍓"><span class="gift-icon">🎀</span>Royal pass<small>for Her Majesty only</small></button>
+<button class="gift" data-secret="Agar aaj ka din thoda heavy ho, toh ek deep breath lijiye. Aapko sab kuch ek saath figure out karne ki zaroorat nahi. One day, one step. 🌷"><span class="gift-icon">🧸</span>A warm hug<small>open whenever you need one</small></button>
+<button class="gift" data-secret="Aaj ka royal mission: ek baar smile zaroor kijiye, paani peena mat bhooliye, aur yaad rakhiye ki aap appreciated hain. ✨"><span class="gift-icon">🪄</span>Royal mission<small>a tiny quest for today</small></button>
+<button class="gift" data-secret="Plot twist: aapki notification kabhi kabhi kisi ke din ka favourite part hoti hai. 🤭💗"><span class="gift-icon">📱</span>A plot twist<small>tap for a silly truth</small></button>
+<button class="gift" data-secret="Allah kare aapka 2027 peaceful mornings, qabool hoti duas, genuine laughter aur beautiful surprises se bhara ho. Ameen. 🌙"><span class="gift-icon">🌙</span>A royal wish<small>made just for you</small></button>
+</div>
+<div class="secret-note" id="giftMessage" aria-live="polite"><p></p></div>
+<p class="small">Kabhi kabhi sabse khoobsurat magic choti choti baaton mein hota hai… ✧</p>
+</div></section>
+
+<section id="wish">
+<div class="wrap">
+<div class="bow">🌙</div>
+<div class="eyebrow">a beautiful new chapter begins</div>
+<h2>Welcome to your 2027, meri pyaari Zufu!</h2>
+<p>Meri dua hai ki yeh saal aapke dil ke liye narm, aapki aankhon ke liye roshan aur aapki zindagi ke liye khoobsurat ho. 💗</p>
+<div class="countdown" id="countdown">
+<div class="time"><strong id="days">--</strong><span>Days</span></div>
+<div class="time"><strong id="hours">--</strong><span>Hours</span></div>
+<div class="time"><strong id="mins">--</strong><span>Minutes</span></div>
+<div class="time"><strong id="secs">--</strong><span>Seconds</span></div>
+</div>
+<p class="hero-card">Naya saal, naye khwaab, aur meri wahi pyaari Zufu — apni cute si chaos aur lajawab smile ke saath. 🎀<br><br><b style="color:var(--deep);font-weight:normal">Happy New Year, meri sabse pyaari Zufu! Aap hamesha yunhi muskurati rahein. ♡</b></p>
+<button class="btn finale-trigger" id="surprise">Unlock your grand finale 👑✨</button>
+<div id="finalMessage" class="finale-reveal" aria-live="polite" hidden><div class="finale-stars">✦ ✧ ♡ ✧ ✦</div><div class="finale-crown">👑</div><div class="finale-label">A FINAL ROYAL MESSAGE FOR YOU</div><h3>To Her Majesty, Queen Zufu</h3><p>Aapki kahaani ke sabse khoobsurat chapters abhi likhe jaane baaki hain. Meri dua hai 2027 aapko woh sukoon de jo dil ko halka kar de, woh log de jo aapki qadar karein, aur itni khushiyan de ki aapki smile kabhi kam na ho. 💗</p><p class="finale-bold">Aap mere liye bohot special hain, aapki izzat aur khushi mere liye matter karti hai — aur aapki smile toh sach mein priceless hai. 💗</p><div class="finale-sign">Dil se izzat, dher saara pyaar aur thoda sa royal drama — Ajmal ♡</div><div class="finale-bottom">THE QUEEN'S NEW YEAR WISH HAS BEEN DELIVERED</div></div>
+</div>
+</section>
+<footer>made with ♡ for Zufu · 2027</footer>
+
+<script>
+const envelope=document.getElementById('envelope');
+const letter=document.getElementById('letterText');
+const letterBtn=document.getElementById('letterBtn');
+const lockNote=document.getElementById('lockNote');
+const unlockAt=new Date('2027-01-01T00:00:00+03:00').getTime();
+let letterIsOpen=false;
+function isUnlocked(){return Date.now()>=unlockAt}
+function updateLetterLock(){
+  const unlocked=isUnlocked();
+  envelope.setAttribute('aria-disabled',String(!unlocked));
+  envelope.style.cursor=unlocked?'pointer':'not-allowed';
+  letterBtn.disabled=!unlocked;
+  letterBtn.style.opacity=unlocked?'1':'.55';
+  letterBtn.textContent=unlocked?(letterIsOpen?'Close my letter':'Open my letter 💗'):'Locked until New Year 🔒';
+  lockNote.textContent=unlocked?'It’s New Year! Your letter is ready. Open it, Zufu! 💗':'Yeh letter 1 January 2027, midnight (Saudi time) par unlock hoga. Tab tak thoda suspense! 🔒🎀';
+}
+function openLetter(){
+  if(!isUnlocked()){updateLetterLock();return}
+  letterIsOpen=!letterIsOpen;
+  envelope.classList.toggle('open',letterIsOpen);
+  letter.classList.toggle('show',letterIsOpen);
+  updateLetterLock();
+}
+envelope.addEventListener('click',openLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+letterBtn.addEventListener('click',openLetter);
+updateLetterLock();
+setInterval(updateLetterLock,1000);
+document.querySelectorAll('.reason').forEach(card=>card.addEventListener('click',()=>{const span=card.querySelector('span');const open=card.dataset.open==='yes';span.textContent=open?'tap to reveal':card.dataset.message;card.dataset.open=open?'no':'yes';card.classList.toggle('revealed',!open);card.setAttribute('aria-expanded',String(!open))}));
+const target=new Date('2027-01-01T00:00:00+03:00').getTime();
+let countdownFinished=false;
+function tick(){
+ const countdown=document.getElementById('countdown');
+ if(!countdown||countdownFinished)return;
+ const diff=Math.max(0,target-Date.now());
+ if(diff===0){countdownFinished=true;countdown.innerHTML='<p>It’s 2027! Happy New Year, Zufu! 🎉💗</p>';return;}
+ const vals=[Math.floor(diff/86400000),Math.floor(diff/3600000)%24,Math.floor(diff/60000)%60,Math.floor(diff/1000)%60];
+ ['days','hours','mins','secs'].forEach((id,i)=>{const node=document.getElementById(id);if(node)node.textContent=String(vals[i]).padStart(2,'0');});
+}
+tick();setInterval(tick,1000);
+// Extra scrapbook interactions; the letter unlock time and remaining letter wording stay unchanged.
+document.querySelectorAll('.memory').forEach(card=>{
+ const reveal=()=>{const note=document.getElementById('memoryNote');note.classList.add('show');note.querySelector('p').textContent='A little memory, a little smile — this moment is safely tucked away in the scrapbook. 💗';};
+ card.addEventListener('click',reveal);
+ card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reveal();}});
+});
+document.querySelectorAll('.gift').forEach(gift=>gift.addEventListener('click',()=>{
+ const box=document.getElementById('giftMessage');
+ box.querySelector('p').textContent=gift.dataset.secret;
+ box.classList.add('show');
+}));
+const newYearMoment=new Date('2027-01-01T00:00:00+03:00').getTime();
+let celebrationShown=false;
+function checkNewYearCelebration(){
+ if(Date.now()>=newYearMoment&&!celebrationShown){
+  celebrationShown=true;
+  document.body.classList.add('celebrating');
+  window.setTimeout(()=>document.body.classList.remove('celebrating'),12000);
+ }
+}
+checkNewYearCelebration();
+setInterval(checkNewYearCelebration,1000);
+
+const finaleButton=document.getElementById('surprise');
+const finalePanel=document.getElementById('finalMessage');
+if(finaleButton&&finalePanel){
+ finaleButton.addEventListener('click',()=>{
+  finalePanel.hidden=false;
+  finaleButton.textContent='The Queen has been celebrated 👑';
+  finaleButton.disabled=true;
+  finalePanel.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
+  document.body.classList.add('celebrating');
+  window.setTimeout(()=>document.body.classList.remove('celebrating'),9000);
+ });
+}
+
+
+// Lightweight decorative atmosphere. It does not touch the site's existing interactions or content.
+(function addRomanticAtmosphere(){
+ const layer=document.getElementById('romanticAtmosphere');
+ if(!layer||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const count=window.innerWidth<600?9:15;
+ for(let i=0;i<count;i++){
+  const petal=document.createElement('i');petal.className='ambient-petal';
+  petal.style.left=((i*37+9)%100)+'%';petal.style.setProperty('--fall',(17+(i%7)*2.4)+'s');
+  petal.style.setProperty('--delay',(-((i*3)%21))+'s');petal.style.transform='scale('+(0.65+(i%4)*.12)+')';layer.appendChild(petal);
+ }
+ for(let i=0;i<12;i++){
+  const glint=document.createElement('i');glint.className='ambient-glint';
+  glint.style.left=((i*29+13)%100)+'%';glint.style.top=((i*43+8)%94)+'%';
+  glint.style.setProperty('--delay',(-i*.7)+'s');layer.appendChild(glint);
+ }
+})();
+
+
+// The royal welcome ceremony is triggered when the Queen section is first visited.
+(function royalWelcomeCeremony(){
+ const section=document.getElementById('queen');
+ const welcome=document.getElementById('royalWelcome');
+ const start=document.getElementById('beginRoyalCeremony');
+ const confetti=document.getElementById('royalConfetti');
+ if(!section||!welcome||!start)return;
+ let shown=false;
+ function shower(){
+  if(!confetti||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const symbols=['✦','✧','♡','🎀','✨'];
+  for(let i=0;i<30;i++){
+   const bit=document.createElement('i');bit.textContent=symbols[i%symbols.length];
+   bit.style.left=((i*37)%100)+'%';bit.style.animationDelay=((i%8)*.09)+'s';
+   bit.style.color=i%2?'#f5d48d':'#f5c6d8';confetti.appendChild(bit);
+   window.setTimeout(()=>bit.remove(),5200);
+  }
+ }
+ function openCourt(){
+  if(shown)return;shown=true;welcome.classList.remove('dismissed');
+ }
+ const observer=new IntersectionObserver(entries=>{
+  if(entries.some(entry=>entry.isIntersecting&&entry.intersectionRatio>.25)){
+   openCourt();observer.disconnect();
+  }
+ },{threshold:[.25,.5]});
+ observer.observe(section);
+ start.addEventListener('click',()=>{
+  shower();welcome.classList.add('dismissed');
+  section.querySelector('.queen-stage')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
+ });
+})();
+</script>
+</body>
+</html>
